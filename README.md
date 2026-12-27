@@ -2,9 +2,9 @@
 
 **Mobile Application · Health Informatics · Intelligent Systems**
 
-An early Android academic prototype exploring how personal wellness metrics, interactive dashboards and intelligent features can be integrated into a single mobile experience.
+An Android health-informatics prototype integrating a Kotlin mobile client, PHP/MySQL services and a Python Flask machine-learning backend. The system explores health-metric tracking, data visualization, model-based risk estimation and AI-assisted image analysis in an educational setting.
 
-> First-year academic project — a selected sample of foundational development skills, not the full extent of my current capabilities.
+> Early academic group project (Workshop 2) — a selected example of applied AI and software integration.
 
 ## Key capabilities
 
@@ -12,9 +12,9 @@ An early Android academic prototype exploring how personal wellness metrics, int
 |---|---|
 | Health tracking | Metric selection, manual record entry and historical data visualization |
 | Dashboard | A consolidated view of wellness measurements and trends |
-| Risk analysis | Prototype risk indicators for educational demonstration |
-| Food recognition | Camera/gallery input and recognition interface with an unknown-result state |
-| Fitness planning | Goal selection and a prototype plan interface |
+| Risk analysis | Random Forest risk estimation; experimental model comparisons include LSTM |
+| Food recognition | Camera/gallery image input and Gemini-powered recognition interface |
+| Fitness planning | Goal selection and AI-assisted planning interface; saved plan history |
 
 ## Application workflow
 
@@ -40,15 +40,24 @@ All screenshots illustrate the original prototype using demonstration data.
 |---|---|---|
 | <img src="goal-selection.png" width="220" alt="Goal selection"> | <img src="fitness-overview.png" width="220" alt="Fitness overview"> | <img src="workout-plan.png" width="220" alt="Workout plan"> |
 
-## Technical focus
+## System architecture
 
-Android Studio · Java/Kotlin · Python · Mobile UI development · Data visualization · Intelligent system integration
+| Layer | Verified technologies |
+|---|---|
+| Android client | Kotlin, Android Studio, AndroidX, Volley, MPAndroidChart |
+| Application backend | PHP, MySQL, HTTP/JSON endpoints |
+| AI backend | Python, Flask, scikit-learn, Random Forest, joblib |
+| Model experiments | Random Forest and LSTM comparisons in Jupyter |
+| AI integrations | Gemini and OpenAI API integration |
+
+The mobile client communicates with PHP services for authentication and records, and Python endpoints for risk estimation and planning. The project includes notebooks for model development and evaluation.
 
 ## Project status
 
-This repository is a project showcase. Source code and verified setup instructions will be added after the project files are available. The gallery above includes all 14 original application screenshots.
+This repository is a project showcase. Source files have been reviewed; public source publication and verified setup instructions are pending a security and permissions review. The gallery above includes all 14 original application screenshots.
 
 This educational prototype is not clinically validated and is not intended for medical diagnosis or treatment.
 
 ---
-Developed by **Rewa Yones** · Artificial Intelligence undergraduate
+Academic group project · Portfolio presented by **Rewa Yones**, Artificial Intelligence undergraduate
+
